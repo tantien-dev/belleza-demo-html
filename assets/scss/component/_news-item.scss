@@ -1,0 +1,30 @@
+/* News item */
+
+.c-news-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 0 20px;
+  font-family: var(--font-serif);
+  text-decoration: none;
+
+  &__date {
+    flex-shrink: 0;
+    width: 150px;
+  }
+
+  &__text {
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  &__icon {
+    width: 20px;
+    height: 20px;
+    background-image: url("../../assets/icons/icon-arrow-down.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    flex-shrink: 0;
+  }
+}

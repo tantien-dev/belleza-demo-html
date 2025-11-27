@@ -1,0 +1,11 @@
+.l-mainvisual {
+  width: 100%;
+  padding: 87px 0;
+  background: url("../../assets/images/common/bg-mv.jpg") center/cover no-repeat;
+  position: relative;
+  text-align: center;
+
+  &__title {
+    font-size: 2.4rem;
+  }
+}

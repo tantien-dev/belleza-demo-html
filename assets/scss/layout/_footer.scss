@@ -1,0 +1,54 @@
+/* Footer */
+
+.l-footer {
+  background: var(--color-bg-main);
+  color: #fff;
+  padding: 60px 0 31px;
+
+  &__flex {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    img {
+      width: 237px;
+      margin-bottom: 40px;
+    }
+  }
+
+  &__address {
+    font-size: 1.4rem;
+    font-style: normal;
+  }
+
+  &__nav {
+    &-list {
+      list-style: none;
+    }
+    &-item {
+      margin-bottom: 10px;
+      &:last-child {
+        margin-bottom: 0;
+      }
+      a {
+        color: #ddd;
+        text-decoration: none;
+        font-size: 1.3rem;
+        transition: opacity 0.2s;
+
+        &:hover {
+          opacity: 0.6;
+        }
+      }
+    }
+  }
+
+  /* Copyright */
+  &__copyright {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 1.4rem;
+    color: #fff;
+  }
+}

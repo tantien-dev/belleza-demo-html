@@ -1,0 +1,50 @@
+// Base styles
+
+html {
+  font-size: 62.5%; // 1rem = 10px
+}
+
+body {
+  font-family: var(--font-main);
+  font-size: var(--fz-base);
+  font-weight: 400;
+  color: var(--color-text-main);
+  background: var(--color-bg-white);
+  line-height: 1.56;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 400;
+}
+
+a {
+  transition: opacity 0.2s ease;
+}
+a:hover {
+  opacity: 0.7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+.l-container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+}

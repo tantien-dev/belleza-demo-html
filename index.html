@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Home - Belleza</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Yuji+Syuku&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="l-header">
+        <div class="l-header__inner">
+
+            <!-- Logo -->
+            <div class="l-header__logo">
+                <h1>
+                    <a href="/">
+                        <img src="./assets/images/common/logo.svg" alt="Logo">
+                    </a>
+                </h1>
+            </div>
+
+            <!-- Right Icons -->
+            <div class="l-header__actions">
+                <a href="#" class="l-header__action">
+                    <span class="l-header__icon l-header__icon--user">
+                        <img src="./assets/icons/icon-user.svg" alt="">
+                    </span>
+                    <span class="l-header__action-text">新規会員登録</span>
+                </a>
+                <a href="#" class="l-header__action">
+                    <span class="l-header__icon l-header__icon--login">
+                        <img src="./assets/icons/icon-login.svg" alt="">
+                    </span>
+                    <span class="l-header__action-text">ログイン</span>
+                </a>
+                <a href="#" class="l-header__action l-header__cart">
+                    <span class="l-header__icon l-header__icon--cart">
+                        <img src="./assets/icons/icon-cart.svg" alt="">
+                    </span>
+                    <span class="c-count">0</span>
+                </a>
+            </div>
+
+        </div>
+
+        <!-- Navigation -->
+        <nav class="l-header__nav">
+            <ul class="l-header__nav-list">
+                <li class="l-header__nav-item l-header__nav-item--active"><a href="/">ホーム</a></li>
+                <li class="l-header__nav-item"><a href="#">商品のご案内・お買い物</a></li>
+                <li class="l-header__nav-item"><a href="company.html">会社概要</a></li>
+                <li class="l-header__nav-item"><a href="#">お問い合わせ</a></li>
+                <li class="l-header__nav-item"><a href="#">よくあるご質問</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <div class="l-hero">
+        <div class="l-hero__inner">
+
+            <div class="l-hero__bg">
+                <img src="./assets/images/top/hero.jpg" alt="hero">
+            </div>
+
+            <div class="l-hero__copy">
+                <p class="l-hero__text">
+                    付け物へ ―。<br>
+                    漬け物から、
+                </p>
+            </div>
+
+            <div class="l-hero__contact">
+                <p class="l-hero__contact-title">お問い合わせ</p>
+
+                <a href="tel:025-374-2341" class="l-hero__tel">
+                    <span class="l-hero__icon l-hero__icon--phone"></span>
+                    <span class="l-hero__tel-number">025-374-2341</span>
+                </a>
+
+                <a href="#" class="l-hero__mail">
+                    <span class="l-hero__icon l-hero__icon--mail"></span>
+                    <span class="l-hero__mail-text">メールフォーム</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Main -->
+    <main class="l-main">
+
+        <!-- Top picks -->
+        <section class="p-top-picks">
+            <div class="p-top-picks__inner l-container">
+
+                <div class="p-top-picks__head">
+                    <div class="c-title">
+                        <h2 class="c-title__heading">おすすめ商品</h2>
+                        <span class="c-title__sub">TOP PICKS</span>
+                    </div>
+                </div>
+
+                <ul class="p-top-picks__list">
+
+                    <!-- item -->
+                    <li class="p-top-picks__item">
+                        <a href="#" class="c-card-product">
+                            <div class="c-card-product__img">
+                                <img src="./assets/images/top/product-1.jpg" alt="">
+                            </div>
+                            <p class="c-card-product__name">たくあんの素（本漬けタイプ）</p>
+                            <p class="c-card-product__price">nnn円（税込）</p>
+                        </a>
+                    </li>
+
+                    <li class="p-top-picks__item">
+                        <a href="#" class="c-card-product">
+                            <div class="c-card-product__img">
+                                <img src="./assets/images/top/product-2.jpg" alt="">
+                            </div>
+                            <p class="c-card-product__name">白菜漬の素（あさ漬けタイプ）</p>
+                            <p class="c-card-product__price">nnn円（税込）</p>
+                        </a>
+                    </li>
+
+                    <li class="p-top-picks__item">
+                        <a href="#" class="c-card-product">
+                            <div class="c-card-product__img">
+                                <img src="./assets/images/top/product-3.jpg" alt="">
+                            </div>
+                            <p class="c-card-product__name">キムチ漬けの素長い名前は省略…</p>
+                            <p class="c-card-product__price">nnn円（税込）</p>
+                        </a>
+                    </li>
+
+                    <li class="p-top-picks__item">
+                        <a href="#" class="c-card-product">
+                            <div class="c-card-product__img">
+                                <img src="./assets/images/top/product-4.jpg" alt="">
+                            </div>
+                            <p class="c-card-product__name">辛子漬の素（袋タイプ）</p>
+                            <p class="c-card-product__price">nnn円（税込）</p>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- News -->
+        <section class="p-news">
+            <div class="p-news__inner l-container">
+
+                <div class="p-news__head">
+
+                    <div class="c-title">
+                        <h2 class="c-title__heading">新着情報</h2>
+                        <span class="c-title__sub">NEWS</span>
+                    </div>
+
+                    <a href="#" class="c-btn c-btn--black">全てのニュース</a>
+                </div>
+
+                <div class="p-news__body">
+                    <ul class="p-news__list">
+
+                        <li class="p-news__item">
+                            <a href="#" class="c-news-item">
+                                <span class="c-news-item__date">2025年11月30日</span>
+                                <span class="c-news-item__text">
+                                    記事タイトル記事タイトル記事タイトル記事タイトル記事タイトル記事タイトル記事タイトル記事タイトルああ…
+                                </span>
+                                <span class="c-news-item__icon"></span>
+                            </a>
+                        </li>
+
+                        <li class="p-news__item">
+                            <a href="#" class="c-news-item">
+                                <span class="c-news-item__date">2025年11月30日</span>
+                                <span class="c-news-item__text">記事タイトル</span>
+                                <span class="c-news-item__icon"></span>
+                            </a>
+                        </li>
+
+                        <li class="p-news__item">
+                            <a href="#" class="c-news-item">
+                                <span class="c-news-item__date">2025年11月30日</span>
+                                <span class="c-news-item__text">記事タイトル</span>
+                                <span class="c-news-item__icon"></span>
+                            </a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Category -->
+        <section class="p-category">
+            <div class="p-category__inner l-container">
+
+                <div class="p-category__head">
+                    <div class="c-title">
+                        <h2 class="c-title__heading">カテゴリ</h2>
+                        <span class="c-title__sub">CATEGORY</span>
+                    </div>
+                </div>
+
+                <ul class="p-category__list">
+
+                    <li class="p-category__item">
+                        <a href="#" class="p-category__link">
+                            <div class="p-category__thumb">
+                                <img src="./assets/images/top/category-1.jpg" alt="">
+                            </div>
+                            <p class="p-category__label">すべての商品</p>
+                        </a>
+                    </li>
+
+                    <li class="p-category__item">
+                        <a href="#" class="p-category__link">
+                            <div class="p-category__thumb">
+                                <img src="./assets/images/top/category-2.jpg" alt="">
+                            </div>
+                            <p class="p-category__label">漬物の素</p>
+                        </a>
+                    </li>
+
+                    <li class="p-category__item">
+                        <a href="#" class="p-category__link">
+                            <div class="p-category__thumb">
+                                <img src="./assets/images/top/category-3.jpg" alt="">
+                            </div>
+                            <p class="p-category__label">粉類</p>
+                        </a>
+                    </li>
+
+                    <li class="p-category__item">
+                        <a href="#" class="p-category__link">
+                            <div class="p-category__thumb">
+                                <img src="./assets/images/top/category-4.jpg" alt="">
+                            </div>
+                            <p class="p-category__label">香辛料</p>
+                        </a>
+                    </li>
+
+                    <li class="p-category__item">
+                        <a href="#" class="p-category__link">
+                            <div class="p-category__thumb">
+                                <img src="./assets/images/top/category-5.jpg" alt="">
+                            </div>
+                            <p class="p-category__label">食品添加物</p>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+        </section>
+
+        <!-- Concept -->
+        <section class="p-concept">
+            <div class="p-concept__inner">
+
+                <h2 class="p-concept__title">
+                    つけものは“漬ける物”から、毎日の食事に副え“付ける物”へと――。
+                </h2>
+
+                <div class="p-concept__text">
+                    <p>
+                        戦後進められた食生活の欧米化により、私たち日本人の食生活は健康面だけでなく、<br>
+                        文化面においても様々な豊かさを享受できるようになりました。
+                    </p>
+                    <p>
+                        しかしながら更なる豊かさの追求は、肉食偏重、脂肪分過多などの栄養バランスの乱れを生み、<br>
+                        これが結果として生活習慣病を引き起こす原因の一つとなることで、現在大きな問題となっています。
+                    </p>
+                    <p>
+                        このような食生活に最も不足しがちなビタミン類、ミネラル類、食物繊維を豊富に含むものが野菜であり、<br>
+                        もともと日本人は古来より栄養を重んじてきました。
+                    </p>
+                    <p>
+                        貴重な栄養素の供給源として、日本人の食卓に必ずあったものが漬物だったのです。
+                    </p>
+                    <p>
+                        漬物は本来、野菜の保存方法として考え出されたものですが、<br>
+                        年間を通じて様々な野菜が日々流通するようになった現代においては、<br>
+                        調味料・簡便性に重点を置いたものへと、徐々にその存在価値も変わってきています
+                    </p>
+                    <p>「日本の伝統文化である漬物をアレンジし、食することによって、<br>
+                        日本人の食生活が抱えている問題を解決する―。<br>
+                        つけものは“漬ける物”から、毎日の食事に副え“付ける物”へと。」
+                    </p>
+
+                    <p class="p-concept__footer">
+                        マルコ食品からの提案です。
+                    </p>
+                </div>
+
+                <div class="p-concept__btn">
+                    <a href="#" class="c-btn c-btn--black">商品一覧</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Calendar -->
+        <section class="p-calendar">
+            <div class="p-calendar__inner l-container">
+
+                <div class="p-calendar__head">
+                    <div class="c-title">
+                        <h2 class="c-title__heading">発送カレンダー</h2>
+                        <span class="c-title__sub">CALENDER</span>
+                    </div>
+                    <p class="p-calendar__note">※<span>赤文字</span>は発送がありません。</p>
+                </div>
+
+                <div class="p-calendar__img">
+                    <img src="./assets/images/top/calendar-1.jpg" alt="">
+                    <img src="./assets/images/top/calendar-2.jpg" alt="">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Area info -->
+        <section class="p-area-info l-container">
+            <div class="p-area-info__inner">
+                <h2 class="p-area-info__title">米トレサビリティ法に関する産地情報</h2>
+            </div>
+        </section>
+
+    </main>
+
+    <!--Footer -->
+    <footer class="l-footer">
+        <div class="l-footer__inner l-container">
+
+            <div class="l-footer__logo">
+                <a href="/">
+                    <img src="./assets/images/common/logo-ft.svg" alt="Logo">
+                </a>
+            </div>
+
+            <div class="l-footer__flex">
+                <address class="l-footer__address">
+                    <p>〒950-1455</p>
+                    <p>新潟県新潟市南区新飯田2655-1</p>
+                    <p>TEL.025-374-2341（代） </p>
+                    <p>FAX.025-374-2343</p>
+                </address>
+                <nav class="l-footer__nav">
+                    <ul class="l-footer__nav-list">
+                        <li class="l-footer__nav-item"><a href="#">ホーム</a></li>
+                        <li class="l-footer__nav-item"><a href="#">商品のご案内・お買い物</a></li>
+                        <li class="l-footer__nav-item"><a href="#">会社概要</a></li>
+                        <li class="l-footer__nav-item"><a href="#">お問い合わせ</a></li>
+                        <li class="l-footer__nav-item"><a href="#">よくあるご質問</a></li>
+                        <li class="l-footer__nav-item">
+                            <a href="#">米トレサビリティ法に関する産地情報</a>
+                        </li>
+                        <li class="l-footer__nav-item"><a href="#">特定商取引に関する表記</a></li>
+                        <li class="l-footer__nav-item"><a href="#">プライバシーポリシー</a></li>
+                        <li class="l-footer__nav-item"><a href="#">いたずら注文、未払いについて</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+
+        <div class="l-footer__copyright">
+            <p>© 2025 マルコ食品 All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>

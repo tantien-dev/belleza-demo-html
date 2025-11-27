@@ -1,0 +1,30 @@
+// Breadcrumb
+.c-breadcrumb {
+  width: 100%;
+  margin-top: 15px;
+
+  &__list {
+    display: flex;
+    gap: 6px;
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+  }
+
+  &__item {
+    color: #444;
+
+    &:not(:last-child)::after {
+      content: " > ";
+    }
+  }
+
+  &__link {
+    color: var(--color-text-sub);
+    text-decoration: none;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.7;
+    }
+  }
+}
